@@ -1,0 +1,10 @@
+com\jdc\mkt\Account.class
+com\jdc\mkt\Enrollment.class
+com\jdc\mkt\Grade.class
+com\jdc\mkt\Embeddedclass.class
+com\jdc\mkt\Classroom.class
+com\jdc\mkt\Student.class
+com\jdc\mkt\teacher.class
+com\jdc\mkt\subject.class
+com\jdc\mkt\Student$Gender.class
+com\jdc\mkt\subject$Major.class

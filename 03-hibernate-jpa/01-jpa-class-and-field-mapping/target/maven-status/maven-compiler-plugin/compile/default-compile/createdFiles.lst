@@ -1,0 +1,8 @@
+com\jdc\mkt\entity\Customer.class
+com\jdc\mkt\entity\AccountHistoryPK.class
+com\jdc\mkt\entity\AccountHistory.class
+com\jdc\mkt\entity\Product$Size.class
+com\jdc\mkt\entity\Category.class
+com\jdc\mkt\entity\AccountHistory$Action.class
+com\jdc\mkt\entity\Account.class
+com\jdc\mkt\entity\Product.class

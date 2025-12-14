@@ -1,0 +1,10 @@
+com\jdc\mkt\PrintLogger.class
+com\jdc\mkt\utils\anno\Connector.class
+com\jdc\mkt\utils\impls\PrintTableByQueryImpl.class
+com\jdc\mkt\inter\PrintTableByQueryInt.class
+com\jdc\mkt\utils\impls\PrintTableByEntityListImpl.class
+com\jdc\mkt\utils\DatabaseType.class
+com\jdc\mkt\utils\impls\JdbcConnectorImpl.class
+com\jdc\mkt\inter\PrintTableByResultSetInt.class
+com\jdc\mkt\utils\impls\JdbcConnectorImpl$ConnectionData.class
+com\jdc\mkt\inter\PrintTableByEntityListInt.class

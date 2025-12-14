@@ -1,0 +1,6 @@
+com\jdc\mkt\entity\Customer.class
+com\jdc\mkt\entity\Address.class
+com\jdc\mkt\entity\Category.class
+com\jdc\mkt\entity\Account.class
+com\jdc\mkt\entity\Product.class
+com\jdc\mkt\entity\Sale.class
